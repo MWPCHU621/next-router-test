@@ -1,6 +1,14 @@
-import Link from "next/link"
+import Link from "next/link";
+import dbConnect from "../../../lib/dbConnect";
 
-export default function Page() {
+
+
+export default async function Page() {
+
+    await dbConnect();
+    
+    
+
     return (
     <div>
         <h1>Hello, Introduction Page</h1>
@@ -8,3 +16,4 @@ export default function Page() {
     </div>
     )
 }
+
